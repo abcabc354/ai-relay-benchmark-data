@@ -1,0 +1,31 @@
+站点名,站内详情页URL,综合72h可用率(%),综合72h样本数,GPT_72h可用率(%),GPT_72h样本数,GPT_72h首字延迟(ms),Claude_72h可用率(%),Claude_72h样本数,Claude_72h首字延迟(ms),Gemini_72h可用率(%),Gemini_72h样本数,Gemini_72h首字延迟(ms),众测已判题通过率(%),众测已判题样本数,72h监测模型明细,最近监测时间(UTC)
+OpenEasyAPI,https://zhongzhuancha.com/transit/info/openeasyapi,100.00,123,100.00,61,7273,100.00,62,4702,N/A,N/A,N/A,92.9,14,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:28:26.855Z
+oxcodex,https://zhongzhuancha.com/transit/info/oxcodex,100.00,120,100.00,60,4673,100.00,60,3140,N/A,N/A,N/A,95.2,21,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:28:29.355Z
+秒牛中转站,https://zhongzhuancha.com/transit/info/miaoniuai,100.00,120,100.00,60,6495,100.00,60,4050,N/A,N/A,N/A,100.0,8,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:27:48.527Z
+8sToken,https://zhongzhuancha.com/transit/info/8stoken,100.00,90,100.00,30,4338,100.00,30,903,100.00,30,5513,96.6,29,claude-haiku-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:38.845Z
+LLMAPI,https://zhongzhuancha.com/transit/info/llmapi,100.00,60,100.00,30,3966,100.00,30,1799,N/A,N/A,N/A,92.3,13,claude-sonnet-5-5 | gpt-6.1-sol,2026-12-15T04:27:16.774Z
+硅基流动,https://zhongzhuancha.com/transit/info/siliconflow,100.00,60,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,75.0,16,deepseek-ai/DeepSeek-V3,2026-12-15T04:28:10.517Z
+YesCodex,https://zhongzhuancha.com/transit/info/yescode,100.00,45,100.00,15,9473,100.00,15,3927,100.00,15,8134,91.7,30,claude-sonnet-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:02.699Z
+ApiBasis,https://zhongzhuancha.com/transit/info/apibasis,100.00,32,100.00,16,11952,N/A,N/A,N/A,100.00,16,8959,100.0,19,gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:10.017Z
+hao.ai,https://zhongzhuancha.com/transit/info/hao-ai,100.00,30,100.00,15,7852,100.00,15,1491,N/A,N/A,N/A,95.5,22,claude-sonnet-5-5 | gpt-6.1-sol,2026-12-15T04:26:55.277Z
+Mintpop,https://zhongzhuancha.com/transit/info/mintpop,100.00,30,N/A,N/A,N/A,100.00,30,2684,N/A,N/A,N/A,83.3,6,claude-sonnet-5-5,2026-12-15T04:27:14.453Z
+x-llm.net,https://zhongzhuancha.com/transit/info/x-llm,100.00,30,100.00,30,3992,N/A,N/A,N/A,N/A,N/A,N/A,96.9,16,gpt-6.1-sol,2026-12-15T04:27:13.757Z
+二狗 API,https://zhongzhuancha.com/transit/info/ergouapi,100.00,30,100.00,15,2986,100.00,15,16513,N/A,N/A,N/A,93.8,24,claude-sonnet-5-5 | gpt-6.1-sol,2026-12-15T04:26:55.450Z
+CDA,https://zhongzhuancha.com/transit/info/cheapdirectapi,99.17,120,100.00,60,5256,98.33,60,2939,N/A,N/A,N/A,95.2,21,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:27:44.255Z
+OpenOX,https://zhongzhuancha.com/transit/info/openox,99.17,120,100.00,60,7325,98.33,60,4113,N/A,N/A,N/A,95.5,11,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:27:40.773Z
+开桥 openqiao,https://zhongzhuancha.com/transit/info/openqiao,99.17,120,100.00,60,5891,98.33,60,4970,N/A,N/A,N/A,95.5,22,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:27:42.539Z
+管饱,https://zhongzhuancha.com/transit/info/directapi,98.33,60,100.00,30,8903,96.67,30,5888,N/A,N/A,N/A,95.5,22,claude-sonnet-5-5 | gpt-6.1-sol,2026-12-15T04:27:12.880Z
+IKunCode,https://zhongzhuancha.com/transit/info/ikuncode,97.78,45,100.00,15,2738,100.00,15,4597,93.33,15,3743,98.3,30,claude-sonnet-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:02.095Z
+悟空API,https://zhongzhuancha.com/transit/info/wkapi,97.78,45,100.00,15,5557,93.33,15,2965,100.00,15,4383,89.7,29,claude-sonnet-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:23.828Z
+ClaudeCN,https://zhongzhuancha.com/transit/info/claudecn,96.88,32,93.75,16,2866,100.00,16,6643,N/A,N/A,N/A,94.7,19,claude-sonnet-5-5 | gpt-6.1-sol,2026-12-15T04:28:46.529Z
+Right Code,https://zhongzhuancha.com/transit/info/rightapi,96.77,62,N/A,N/A,N/A,96.77,62,2489,N/A,N/A,N/A,93.8,8,claude-opus-5-5 | claude-sonnet-5-5,2026-12-15T04:28:32.072Z
+浮生云算,https://zhongzhuancha.com/transit/info/fushengyunsuan,96.67,30,96.67,30,1650,N/A,N/A,N/A,N/A,N/A,N/A,100.0,13,gpt-6.1-sol,2026-12-15T04:27:17.100Z
+OpenLux,https://zhongzhuancha.com/transit/info/openlux,95.83,48,100.00,16,4617,100.00,16,4750,87.50,16,3122,92.3,26,claude-sonnet-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:36.338Z
+球球Token,https://zhongzhuancha.com/transit/info/qiuqiutoken,93.75,32,93.75,16,3215,N/A,N/A,N/A,93.75,16,3393,100.0,23,gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:03.515Z
+OfficesAI,https://zhongzhuancha.com/transit/info/officesai,90.00,60,100.00,30,3175,80.00,30,34763,N/A,N/A,N/A,100.0,21,claude-sonnet-5 | gpt-6-astra,2026-12-15T04:29:12.992Z
+DragonAPI,https://zhongzhuancha.com/transit/info/dragonapi,81.11,90,100.00,30,3380,100.00,30,5359,43.33,30,6562,93.2,22,claude-haiku-5-5 | gemini-3.6-flash | gpt-6.1-sol,2026-12-15T04:27:21.502Z
+AutoRouter,https://zhongzhuancha.com/transit/info/autorouter,65.56,90,96.67,30,11719,100.00,30,1358,0.00,30,N/A,95.0,20,claude-haiku-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:28:30.341Z
+Packy Code,https://zhongzhuancha.com/transit/info/packy-code,50.00,120,100.00,60,2812,0.00,60,N/A,N/A,N/A,N/A,100.0,16,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:28:50.315Z
+Moniker,https://zhongzhuancha.com/transit/info/moniker,50.00,46,26.67,15,5464,73.33,15,3268,50.00,16,18730,96.8,31,claude-sonnet-5 | gemini-3.8-flash | gemini-4-neon | gpt-5.6-terra,2026-12-15T04:27:02.886Z
+Modelflare,https://zhongzhuancha.com/transit/info/modelflare,31.91,47,0.00,16,N/A,100.00,15,3306,0.00,16,N/A,100.0,16,claude-haiku-5-5 | gemini-4-neon | gpt-6.1-sol,2026-12-15T04:27:03.393Z
+micuapi,https://zhongzhuancha.com/transit/info/micuapi,0.00,122,0.00,62,N/A,0.00,60,N/A,N/A,N/A,N/A,100.0,13,claude-opus-5-5 | claude-sonnet-5-5 | gpt-6-astra | gpt-6.1-sol,2026-12-15T04:28:29.753Z
